@@ -130,8 +130,6 @@ Permite adăugarea funcționalităților personalizate ale temei, cum ar fi înc
 
 2\. \[WordPress Codex – Theme Development](https://codex.wordpress.org/Theme\_Development)  
 
-3\. \[WPBeginner – How to Create a WordPress Theme](https://www.wpbeginner.com/wp-themes/how-to-create-a-wordpress-theme/)  
-
 4\. \[CSS-Tricks – A Complete Guide to Flexbox](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)  
 
 5\. \[MDN Web Docs – HTML \& CSS](https://developer.mozilla.org/en-US/docs/Web)  
